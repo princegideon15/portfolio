@@ -82,6 +82,11 @@ footer a:hover{color:var(--cy);text-shadow:0 0 10px var(--cy)}
 .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
 .rv.in{opacity:1;transform:none}
 .demo{display:grid;grid-template-columns:1fr 1.2fr;gap:20px}
+.pv{height:92px;border-radius:10px;margin-bottom:14px;display:flex;align-items:center;justify-content:center;font:700 2.2rem "Rajdhani";letter-spacing:.06em;border:1px solid var(--ln);text-shadow:0 0 18px currentColor}
+.pj h3{margin:6px 0}.pj .mm{color:var(--cy);font:400 .8rem "JetBrains Mono",monospace;margin:0 0 10px}.pj .btn.m{margin-left:0}
+.pj .cat{color:var(--mg);font:500 .72rem "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
+.pj .tg{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.pj .tg span{border:1px solid var(--ln);border-radius:6px;padding:2px 8px;font:400 .72rem "JetBrains Mono",monospace;color:var(--mu)}
+.pj .go{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.pj .btn{padding:8px 16px;font-size:.85rem}
 ol#manual{margin:0;padding-left:20px;color:var(--mu)}ol#manual li{margin:10px 0}
 #dform label{display:block;font-size:.85rem;color:var(--mu);margin:10px 0 4px;text-transform:uppercase;letter-spacing:.08em}
 #dform input,#dform select{width:100%;padding:10px 12px;background:#050b1a;border:1px solid var(--ln);color:var(--tx);border-radius:8px;font:400 .9rem "JetBrains Mono",monospace}
@@ -97,7 +102,7 @@ ol#manual{margin:0;padding-left:20px;color:var(--mu)}ol#manual li{margin:10px 0}
 </head>
 <body>
 <nav><div class="wrap"><a class="logo" href="#top">GP<b>_</b>BALDE</a>
-<div class="links"><a href="#features">Services</a><a href="#demo">Try it</a><a href="#process">Process</a><a href="#dashboard">Stack</a><a href="#contact">Contact</a></div></div></nav>
+<div class="links"><a href="#features">Services</a><a href="#demo">Try it</a><a href="#projects">Projects</a><a href="#process">Process</a><a href="#dashboard">Stack</a><a href="#contact">Contact</a></div></div></nav>
 
 <main id="top">
 <div class="wrap hero">
@@ -122,7 +127,10 @@ ol#manual{margin:0;padding-left:20px;color:var(--mu)}ol#manual li{margin:10px 0}
 <div class="demo rv"><div class="dash"><h3>Manual today</h3><ol id="manual"></ol></div>
 <div class="dash"><h3>Digital app</h3><div id="dform"></div></div></div>
 <div class="dash rv" style="margin-top:20px;overflow-x:auto"><h3>Records <span class="mono" style="color:var(--cy);font-size:.8rem" id="cnt"></span></h3><table class="tbl" id="tbl"></table></div></section>
-<section id="process"><span class="tag">// 03 process</span><h2>How we go from paper to live</h2>
+<section id="projects"><span class="tag">// 03 projects</span><h2>Sample apps, live on Vercel</h2>
+<p class="sub">Real web apps I have built and deployed. Open one and use it.</p>
+<div class="chips" id="pjchips"></div><div class="cards" id="pj"></div></section>
+<section id="process"><span class="tag">// 04 process</span><h2>How we go from paper to live</h2>
 <p class="sub">Simple steps, and you see working screens early.</p>
 <div class="cards">
 <div class="card rv"><div class="ic">01</div><h3>Understand</h3><p>We walk through how the work happens today and where it gets stuck.</p></div>
@@ -131,7 +139,7 @@ ol#manual{margin:0;padding-left:20px;color:var(--mu)}ol#manual li{margin:10px 0}
 <div class="card rv"><div class="ic">04</div><h3>Launch</h3><p>Training for your users, documentation, and fixes after go-live.</p></div>
 </div></section>
 
-<section id="dashboard"><span class="tag">// 04 full-stack profile</span><h2>Behind the apps: my stack</h2>
+<section id="dashboard"><span class="tag">// 05 full-stack profile</span><h2>Behind the apps: my stack</h2>
 <p class="sub">Full-stack web developer with PHP, MySQL and modern front-end tools. Select a role to read about it, or filter the stack.</p>
 <div class="dash rv">
 <div class="stats">
@@ -144,14 +152,14 @@ ol#manual{margin:0;padding-left:20px;color:var(--mu)}ol#manual li{margin:10px 0}
 <div><h3>Stack</h3><div class="chips" id="chips"></div><div class="sk" id="sk"></div></div>
 </div></div></section>
 
-<section id="code"><span class="tag">// 05 terminal</span><h2>Code showcase</h2>
+<section id="code"><span class="tag">// 06 terminal</span><h2>Code showcase</h2>
 <p class="sub">A quick look at my stack and history from the command line.</p>
 <div class="term rv"><div class="dots"><i></i><i></i><i></i></div><pre id="tm" aria-label="Animated terminal"></pre></div></section>
 </div>
 </main>
 
 <footer id="contact"><div class="wrap"><h2 class="grad" style="display:inline-block;margin-bottom:6px">Have a manual process to digitize?</h2><p style="margin:0 0 22px">Tell me what you do on paper today and I will help you turn it into an app.</p><a class="btn" href="mailto:gerardbalde15@gmail.com?subject=Paper%20to%20digital%20project" style="margin-bottom:28px">Email me</a>
-<div class="soc"><a href="mailto:gerardbalde15@gmail.com">Email</a><a href="https://www.linkedin.com/in/gerard-paul-balde-74956aab/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/gpstudioph/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/gpstudioph" target="_blank" rel="noopener">Facebook</a></div>
+<div class="soc"><a href="mailto:gerardbalde15@gmail.com">Email</a><a href="https://www.linkedin.com/in/gerard-paulbalde-74956aab" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/gpstudioph/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/gpstudioph" target="_blank" rel="noopener">Facebook</a></div>
 <div class="mono" style="font-size:.8rem">gerardbalde15@gmail.com · Biñan City, Laguna, Philippines</div></div></footer>
 
 <script>
@@ -210,6 +218,25 @@ function drawDemo(){const P=procs[cp],pc=$("#pchips");pc.innerHTML="";
 function drawTbl(){const P=procs[cp],r=rows[cp];$("#cnt").textContent=r.length?`(${r.length})`:"";
  $("#tbl").innerHTML=`<tr>${P.f.map(f=>`<th>${f[0]}</th>`).join("")}<th>Status</th></tr>`+(r.length?r.map(x=>`<tr>${x.map(v=>`<td>${esc(v)}</td>`).join("")}<td class="ok">Recorded</td></tr>`).join(""):`<tr><td colspan="${P.f.length+1}" style="color:var(--mu)">No records yet. Submit the form above.</td></tr>`)}
 drawDemo();
+const VERCEL="";
+const projects=[
+{n:"Photography Portfolio Website",c:"Business",m:"Digitizes: bookings, terms and signed agreements",d:"Photography studio site and installable PWA with a portfolio, packages, availability, a booking form with data privacy consent, and a downloadable agreement PDF.",t:["PWA","Booking form","PDF agreement"],url:"https://gpstudioph.vercel.app/"},
+{n:"JBL Speaker Rental Agreement Builder",c:"Business",m:"Digitizes: rental agreements and the booking calendar",d:"Rental calendar with a step-by-step agreement builder, profit tracking and Messenger sharing.",t:["Calendar","Agreement builder"],url:"https://rentmyjbl.vercel.app/"},
+{n:"SALN",c:"Forms and records",m:"Digitizes: the paper SALN form (CSC Form AS-1)",d:"Declarants fill in, store and print their yearly SALN in the official layout. Import from Excel or PDF, with a tutorial and light/dark theme.",t:["Import/Export","Print layout","Dark mode"],url:"https://my-saln.vercel.app/"},
+{n:"OJT Assessment Platform",c:"Learning",m:"Digitizes: intern training and assessment",d:"InternHub, an IT on-the-job training learning platform for interns at the National Research Council of the Philippines.",t:["Learning platform","NRCP"],url:"https://ojtlmp.vercel.app/"},
+{n:"PMS Tracker",c:"Productivity",m:"Digitizes: the paper PMS inspection sheet and job orders",d:"Preventive maintenance tracker with an inspection checklist, service log and reminders for upcoming maintenance.",t:["Mobile-friendly","Reminders","Service log"],url:"https://pms-tracker-gp.vercel.app/"},
+{n:"My Desk",c:"Productivity",m:"Digitizes: your daily startup routine",d:"A personal workspace start page with a daily briefing (weather, fuel prices, traffic and tech news), shortcuts, to-do list and calendar.",t:["Dashboard","Shortcuts","Dark mode"],url:"https://my-desk-sage.vercel.app/"},
+{n:"Wedding RSVP",c:"Events",m:"Digitizes: wedding invitations and guest replies",d:"A wedding website where guests can see the details and send their RSVP.",t:["Mobile-first","RSVP"],url:"https://gerardandrizzawedding.vercel.app/"},
+{n:"Binguhan Game",c:"Games and creative",m:"Digitizes: the bingo night",d:"Bingo with two roles: the shaker shakes the phone to call numbers 1 to 75, and players mark up to six cards. No account needed.",t:["Phone shake","Multiplayer, face to face"],url:"https://binguhan.vercel.app/"},
+{n:"Beat Composer",c:"Games and creative",m:"An interactive music tool in the browser",d:"Beat maker with style packs, a sequencer, piano, EQ and recording.",t:["Sequencer","Piano","Recording"],url:"https://beatforgestudio.vercel.app/"},
+{n:"Life Cards Game",c:"Games and creative",m:"Digitizes: conversation card games",d:"Random life-question card game in English and Tagalog with themes, challenges and a tutorial.",t:["EN / Tagalog","Themes","Tutorial"],url:"https://lifeandfuncards.vercel.app/"}
+];
+let pc="All";
+function drawPj(){const cs=["All",...new Set(projects.map(p=>p.c))],ch=$("#pjchips");ch.innerHTML="";
+ cs.forEach(n=>{const b=document.createElement("button");b.className="chip";b.textContent=n;b.setAttribute("aria-pressed",n===pc);b.onclick=()=>{pc=n;drawPj()};ch.appendChild(b)});
+ $("#pj").innerHTML=projects.filter(p=>pc==="All"||p.c===pc).map((p,i)=>{const h=i%2?330:190;
+  return `<div class="card pj"><div class="pv" style="color:hsl(${h} 100% 60%);background:linear-gradient(135deg,hsl(${h} 100% 50%/.16),transparent)">${esc(p.n.split(" ").map(w=>w[0]).join("").slice(0,3))}</div><span class="cat">${esc(p.c)}</span><h3>${esc(p.n)}</h3><p class="mm">${esc(p.m)}</p><p>${esc(p.d)}</p><div class="tg">${p.t.map(x=>`<span>${esc(x)}</span>`).join("")}</div><div class="go">${p.url?`<a class="btn" href="${esc(p.url)}" target="_blank" rel="noopener">Open live app</a>`:""}${p.repo?`<a class="btn m" href="${esc(p.repo)}" target="_blank" rel="noopener">Source</a>`:""}</div></div>`}).join("")}
+drawPj();
 let cat="All";
 function paint(){const c=$("#chips");c.innerHTML="";["All",...skills.map(s=>s[0])].forEach(n=>{const b=document.createElement("button");b.className="chip";b.textContent=n;b.setAttribute("aria-pressed",n===cat);b.onclick=()=>{cat=n;paint()};c.appendChild(b)});
  $("#sk").innerHTML=skills.filter(s=>cat==="All"||s[0]===cat).flatMap(s=>s.slice(1)).map(x=>`<span>${x}</span>`).join("")}
